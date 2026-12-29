@@ -1,0 +1,9 @@
+
+streamlit
+nltk
+scikit-learn
+networkx
+pymupdf
+rouge-score
+reportlab
+numpy
